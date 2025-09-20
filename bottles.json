@@ -1,0 +1,54 @@
+{
+  "bottles": [
+    {
+      "id": 1,
+      "name": "Classic Water Bottle",
+      "material": "Plastic (PET)",
+      "capacity_ml": 500,
+      "color": "Transparent",
+      "recyclable": true,
+      "price_usd": 1.25,
+      "image_url": "https://example.com/images/classic-water-bottle.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Sports Bottle",
+      "material": "Aluminum",
+      "capacity_ml": 750,
+      "color": "Blue",
+      "recyclable": true,
+      "price_usd": 8.99,
+      "image_url": "https://example.com/images/sports-bottle.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Wine Bottle",
+      "material": "Glass",
+      "capacity_ml": 750,
+      "color": "Green",
+      "recyclable": true,
+      "price_usd": 12.50,
+      "image_url": "https://example.com/images/wine-bottle.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Juice Bottle",
+      "material": "Plastic (HDPE)",
+      "capacity_ml": 1000,
+      "color": "Orange",
+      "recyclable": true,
+      "price_usd": 2.75,
+      "image_url": "https://example.com/images/juice-bottle.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Luxury Perfume Bottle",
+      "material": "Glass",
+      "capacity_ml": 100,
+      "color": "Clear Frosted",
+      "recyclable": false,
+      "price_usd": 45.00,
+      "image_url": "https://example.com/images/perfume-bottle.jpg"
+    }
+  ]
+}
